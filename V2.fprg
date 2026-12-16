@@ -4,9 +4,9 @@
         <attribute name="name" value="V1"/>
         <attribute name="authors" value="Yusufova-Zarina"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-14 05:48:19 "/>
+        <attribute name="saved" value="2026-12-16 05:05:50 "/>
         <attribute name="created" value="WXVzdWZvdmEtWmFyaW5hO1BDLTExOzIwMjYtMTItMTE7IjA1OjE1OjU0ICI7MzAwNA=="/>
-        <attribute name="edited" value="WXVzdWZvdmEtWmFyaW5hO1BDLTExOzIwMjYtMTItMTQ7IjA1OjQ4OjE5ICI7MjszMTIz"/>
+        <attribute name="edited" value="WXVzdWZvdmEtWmFyaW5hO1BDLTExOzIwMjYtMTItMTY7IjA1OjA1OjUwICI7MzszMTE0"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -57,7 +57,20 @@
                         </if>
                     </else>
                 </if>
+                <assign variable="sum" expression="sum + temp"/>
+                <if expression="temp &lt; 0">
+                    <then>
+                        <assign variable="frost" expression="frost + 1"/>
+                    </then>
+                    <else/>
+                </if>
+                <assign variable="avarage" expression="sum / days"/>
             </for>
+            <output expression="&quot;&#1057;&#1088;&#1077;&#1076;&#1085;&#1103;&#1103;: &quot; &amp; avarage" newline="True"/>
+            <output expression="&quot;&#1052;&#1072;&#1082;&#1089;: &quot; &amp; high" newline="True"/>
+            <output expression="&quot;&#1052;&#1080;&#1085;: &quot; &amp; low" newline="True"/>
+            <output expression="&quot;&#1052;&#1086;&#1088;&#1086;&#1079;&#1085;&#1099;&#1077; &#1076;&#1085;&#1080;: &quot; &amp; frost" newline="True"/>
+            <output expression="&quot;&#1058;&#1077;&#1087;&#1083;&#1099;&#1093; &#1076;&#1085;&#1077;&#1081;: &quot; &amp; warmest" newline="True"/>
         </body>
     </function>
 </flowgorithm>
