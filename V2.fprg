@@ -4,9 +4,9 @@
         <attribute name="name" value="V1"/>
         <attribute name="authors" value="Yusufova-Zarina"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 05:05:50 "/>
+        <attribute name="saved" value="2026-12-16 05:09:15 "/>
         <attribute name="created" value="WXVzdWZvdmEtWmFyaW5hO1BDLTExOzIwMjYtMTItMTE7IjA1OjE1OjU0ICI7MzAwNA=="/>
-        <attribute name="edited" value="WXVzdWZvdmEtWmFyaW5hO1BDLTExOzIwMjYtMTItMTY7IjA1OjA1OjUwICI7MzszMTE0"/>
+        <attribute name="edited" value="WXVzdWZvdmEtWmFyaW5hO1BDLTExOzIwMjYtMTItMTY7IjA1OjA5OjE1ICI7NDszMTIw"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -70,7 +70,7 @@
             <output expression="&quot;&#1052;&#1072;&#1082;&#1089;: &quot; &amp; high" newline="True"/>
             <output expression="&quot;&#1052;&#1080;&#1085;: &quot; &amp; low" newline="True"/>
             <output expression="&quot;&#1052;&#1086;&#1088;&#1086;&#1079;&#1085;&#1099;&#1077; &#1076;&#1085;&#1080;: &quot; &amp; frost" newline="True"/>
-            <output expression="&quot;&#1058;&#1077;&#1087;&#1083;&#1099;&#1093; &#1076;&#1085;&#1077;&#1081;: &quot; &amp; warmest" newline="True"/>
+            <output expression="&quot;&#1058;&#1077;&#1087;&#1083;&#1099;&#1077; &#1076;&#1085;&#1080;: &quot; &amp; warmest" newline="True"/>
         </body>
     </function>
 </flowgorithm>
