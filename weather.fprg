@@ -4,9 +4,9 @@
         <attribute name="name" value="V1"/>
         <attribute name="authors" value="Yusufova-Zarina"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 05:09:15 "/>
+        <attribute name="saved" value="2026-12-18 05:16:48 "/>
         <attribute name="created" value="WXVzdWZvdmEtWmFyaW5hO1BDLTExOzIwMjYtMTItMTE7IjA1OjE1OjU0ICI7MzAwNA=="/>
-        <attribute name="edited" value="WXVzdWZvdmEtWmFyaW5hO1BDLTExOzIwMjYtMTItMTY7IjA1OjA5OjE1ICI7NDszMTIw"/>
+        <attribute name="edited" value="WXVzdWZvdmEtWmFyaW5hO1BDLTExOzIwMjYtMTItMTg7IjA1OjE2OjQ4ICI7NTszMTI3"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -14,7 +14,7 @@
             <output expression="&quot;&#1057;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1076;&#1085;&#1077;&#1081;?&quot;" newline="True"/>
             <declare name="warmest" type="Integer" array="False" size=""/>
             <declare name="frost" type="Integer" array="False" size=""/>
-            <declare name="avarage" type="Integer" array="False" size=""/>
+            <declare name="avarage" type="Real" array="False" size=""/>
             <declare name="sum" type="Integer" array="False" size=""/>
             <declare name="low" type="Integer" array="False" size=""/>
             <declare name="high" type="Integer" array="False" size=""/>
@@ -23,7 +23,7 @@
             <declare name="days" type="Integer" array="False" size=""/>
             <input variable="days"/>
             <while expression="days &lt; 1 or days &gt;  31">
-                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086; &#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1089;&#1085;&#1086;&#1074;&#1072;&quot;" newline="True"/>
+                <output expression="&quot;&#1044;&#1085;&#1077;&#1081; &#1076;&#1086;&#1083;&#1078;&#1085;&#1086; &#1073;&#1099;&#1090;&#1100; &#1086;&#1090; 1 &#1076;&#1086; 31&quot;" newline="True"/>
                 <input variable="days"/>
             </while>
             <assign variable="sum" expression="0"/>
@@ -69,8 +69,8 @@
             <output expression="&quot;&#1057;&#1088;&#1077;&#1076;&#1085;&#1103;&#1103;: &quot; &amp; avarage" newline="True"/>
             <output expression="&quot;&#1052;&#1072;&#1082;&#1089;: &quot; &amp; high" newline="True"/>
             <output expression="&quot;&#1052;&#1080;&#1085;: &quot; &amp; low" newline="True"/>
-            <output expression="&quot;&#1052;&#1086;&#1088;&#1086;&#1079;&#1085;&#1099;&#1077; &#1076;&#1085;&#1080;: &quot; &amp; frost" newline="True"/>
-            <output expression="&quot;&#1058;&#1077;&#1087;&#1083;&#1099;&#1077; &#1076;&#1085;&#1080;: &quot; &amp; warmest" newline="True"/>
+            <output expression="&quot;&#1052;&#1086;&#1088;&#1086;&#1079;&#1085;&#1099;&#1093; &#1076;&#1085;&#1077;&#1081;: &quot; &amp; frost" newline="True"/>
+            <output expression="&quot;&#1057;&#1072;&#1084;&#1099;&#1081; &#1090;&#1077;&#1087;&#1083;&#1099;&#1081; &#1076;&#1077;&#1085;&#1100;: &quot; &amp; warmest" newline="True"/>
         </body>
     </function>
 </flowgorithm>
